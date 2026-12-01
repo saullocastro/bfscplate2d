@@ -2,7 +2,7 @@
 
 The dates of the released versions are those of their tagged commits.
 
-## 0.5.3 (2026-11-28)
+## 0.5.4 (2026-12-01)
 
 ### Breaking
 
@@ -47,6 +47,8 @@ The dates of the released versions are those of their tagged commits.
 
 ### Documentation
 
+- The mentions of pyfe3d are renamed to structfea, the new name of its
+  package and repository.
 - The documentation is built by the workflow `auto_doc.yml` for every pull request and deployed to the
   `gh-pages` branch for every tag (or a manual run), with the packages of `requirements_doc.txt`.
 - D1: functional docstrings of the modules, of `BFSCPlate2D` and of every
@@ -73,7 +75,7 @@ The dates of the released versions are those of their tagged commits.
   `ex_structsolve_nonlinear.ipynb`.
 - The shape functions are written `\boldsymbol{S}^u`, `\boldsymbol{S}^v`,
   `\boldsymbol{S}^w` and their derivatives, e.g. `\boldsymbol{S}^w_{,x}`,
-  as in pyfe3d.
+  as in structfea.
 - Notation of the book in the math of the docstrings, the user guide and
   the test docstrings: vectors bold lower case without braces, e.g.
   `\boldsymbol{u}_e` (was `\{u_e\}`), the force vectors and the residual
