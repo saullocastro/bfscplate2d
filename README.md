@@ -32,7 +32,7 @@ usage examples solve the nonlinear analyses with
 Citing this library
 ===================
 
-Saullo G. P. Castro (2026). Implementation of the BFSC plate finite element in 2D (Version 0.5.3). https://github.com/saullocastro/bfscplate2d.
+Saullo G. P. Castro (2026). Implementation of the BFSC plate finite element in 2D (Version 0.5.4). https://github.com/saullocastro/bfscplate2d.
 
 
 Documentation
@@ -46,7 +46,7 @@ History
 
 See [CHANGELOG.md](CHANGELOG.md) for the details of each version.
 
-* version 0.5.3 (2026-11-28)
+* version 0.5.4 (2026-12-01)
     - The shape functions renamed from `N` to `S`, as in bfsccylinder: the
       attributes `Nu`, ..., `Nw_y` and the methods `update_Nu`, ...,
       `update_Nw_y` of `BFSCPlate2D` are `Su`, ..., `Sw_y` and
